@@ -9,5 +9,6 @@ public class Main {
         manager.addNumero(8);
         manager.addNumero(9);
         manager.addNumero(10);
+        System.out.println("La suma de los números del arreglo es: " + manager.getSuma());
     }
 }
